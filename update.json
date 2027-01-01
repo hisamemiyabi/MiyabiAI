@@ -1,5 +1,5 @@
 {
-  "version": "0.0.65",
-  "notes": "モデル読み込み時に進捗バーを出しました。",
+  "version": "0.0.66",
+  "notes": "Basaltモデル読み込みを修正しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
