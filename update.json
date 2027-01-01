@@ -1,5 +1,5 @@
 {
-  "version": "0.0.5",
-  "notes": "全ボタンをチェックし、未接続のボタンを修正しました。",
+  "version": "0.0.6",
+  "notes": "新しいチャットが表示されない不具合を修正しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
