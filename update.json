@@ -1,5 +1,5 @@
 {
-  "version": "2027.01.01.1532",
-  "notes": "テーマ・カラー・再起動ボタンの不具合を修正しました。",
+  "version": "2027.01.01.1533",
+  "notes": "再起動後に立ち上がらない不具合を修正しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
