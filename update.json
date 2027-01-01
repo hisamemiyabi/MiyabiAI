@@ -1,5 +1,5 @@
 {
-  "version": "2027.01.01.1512",
-  "notes": "添付ボタン改善とドラッグ＆ドロップ添付を追加しました。",
-  "download_url": "https://raw.githubusercontent.com/hisamemiyabi/MiyabiAI/main/miyabi-ai-pc.zip"
+  "version": "2027.01.01.1513",
+  "notes": "アップデート確認がすぐ反映されるよう修正しました。",
+  "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
