@@ -1,5 +1,5 @@
 {
-  "version": "2027.01.01.1540",
-  "notes": "再起動ログの出力先を増やしました。",
+  "version": "2027.01.01.1541",
+  "notes": "ログの出力先をアプリフォルダに統一しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
