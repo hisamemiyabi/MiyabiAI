@@ -1,5 +1,5 @@
 {
-  "version": "2027.01.01.1616",
-  "notes": "チャットの名前変更機能を追加しました。",
+  "version": "2027.01.01.1621",
+  "notes": "チャット削除時にAI処理を停止するようにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
