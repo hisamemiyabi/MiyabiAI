@@ -1,5 +1,5 @@
 {
-  "version": "0.0.51",
-  "notes": "生成モデルダウンロードを修正しました。",
+  "version": "0.0.52",
+  "notes": "Basaltの起動方法を修正しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
