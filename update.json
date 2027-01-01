@@ -1,5 +1,5 @@
 {
-  "version": "0.0.23",
-  "notes": "iPhone連携のアクセスコードエラーを修正しました。",
+  "version": "0.0.24",
+  "notes": "PC版とiPhone版のチャット共有を強化しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
