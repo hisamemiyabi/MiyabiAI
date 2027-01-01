@@ -1,5 +1,5 @@
 {
-  "version": "0.0.10",
-  "notes": "ボタン選択状態を保持するようにしました。",
+  "version": "0.0.11",
+  "notes": "選択中テーマ表示と保持を修正しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
