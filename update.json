@@ -1,5 +1,5 @@
 {
-  "version": "0.0.8",
-  "notes": "ダウンロードゲージをリッチにしました。",
+  "version": "0.0.9",
+  "notes": "モデルダウンロード速度を表示しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
