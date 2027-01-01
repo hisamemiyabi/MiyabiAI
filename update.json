@@ -1,5 +1,5 @@
 {
-  "version": "0.0.24",
-  "notes": "PC版とiPhone版のチャット共有を強化しました。",
+  "version": "0.0.25",
+  "notes": "設計工程を高速化しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
