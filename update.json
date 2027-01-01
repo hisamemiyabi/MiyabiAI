@@ -1,5 +1,5 @@
 {
-  "version": "0.0.56",
-  "notes": "Basaltの503エラーを修正しました。",
+  "version": "0.0.57",
+  "notes": "Basaltモデルの続きからダウンロードするようにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
