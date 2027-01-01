@@ -1,5 +1,5 @@
 {
-  "version": "2027.01.01.1510",
-  "notes": "二重起動を防止しました。",
+  "version": "2027.01.01.1511",
+  "notes": "歯車マークを見やすくしました。",
   "download_url": "https://raw.githubusercontent.com/hisamemiyabi/MiyabiAI/main/miyabi-ai-pc.zip"
 }
