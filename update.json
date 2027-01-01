@@ -1,5 +1,5 @@
 {
-  "version": "0.0.29",
-  "notes": "チャット削除時に処理を全て停止するようにしました。",
+  "version": "0.0.30",
+  "notes": "llama-serverの二重起動を防止しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
