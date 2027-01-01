@@ -1,5 +1,5 @@
 {
-  "version": "0.0.41",
-  "notes": "Basaltとモデルを自動取得するようにしました。",
+  "version": "0.0.42",
+  "notes": "起動時の自動アップデートを修正しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
