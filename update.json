@@ -1,5 +1,5 @@
 {
-  "version": "0.0.68",
-  "notes": "メモリ解放を追加しました。",
+  "version": "0.0.69",
+  "notes": "Basaltの400エラーを修正しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
