@@ -1,5 +1,5 @@
 {
-  "version": "0.0.60",
-  "notes": "Basalt起動時のVRAM不足を修正しました。",
+  "version": "0.0.61",
+  "notes": "Basalt使用時の黒いウィンドウを抑制しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
