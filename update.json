@@ -1,5 +1,5 @@
 {
-  "version": "0.0.11",
-  "notes": "選択中テーマ表示と保持を修正しました。",
+  "version": "0.0.12",
+  "notes": "ライト/ダーク選択状態を表示しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
