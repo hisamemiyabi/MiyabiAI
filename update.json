@@ -1,5 +1,5 @@
 {
-  "version": "2027.01.01.1536",
-  "notes": "再起動画面を画面中央に表示するようにしました。",
+  "version": "2027.01.01.1537",
+  "notes": "ダークモードで設定画面の文字が見えない不具合を修正しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
