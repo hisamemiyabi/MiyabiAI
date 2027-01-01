@@ -1,5 +1,5 @@
 {
-  "version": "2027.01.01.1502",
-  "notes": "iPhone版の画面を調整しました（見切れ防止・チャットスクロール）。",
+  "version": "2027.01.01.1504",
+  "notes": "中断記録と常駐（トレイ）機能を追加しました。",
   "download_url": "https://raw.githubusercontent.com/hisamemiyabi/MiyabiAI/main/miyabi-ai-pc.zip"
 }
