@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.0.100",
   "notes": "iPhone版で成果物ダウンロード時に画面から戻れなくなる問題を修正しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
