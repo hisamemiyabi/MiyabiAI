@@ -1,5 +1,5 @@
 {
-  "version": "0.0.101",
-  "notes": "iPhone版の成果物ダウンロードを共有シート方式に変え、画面から戻れなくならないようにしました。",
+  "version": "0.0.102",
+  "notes": "同じ文を繰り返すループを防ぐため、繰り返し抑制を追加しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
