@@ -1,5 +1,5 @@
 {
-  "version": "0.0.97",
-  "notes": "設定画面のボタンのアイコンを消し、再開・再起動をアップデート確認と同じデザインにしました。",
+  "version": "0.0.98",
+  "notes": "中断された作業があるチャットを開いた時に、再開するかポップアップで聞くようにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
