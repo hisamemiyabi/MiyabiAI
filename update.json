@@ -1,5 +1,5 @@
 {
-  "version": "0.0.91",
-  "notes": "バックグラウンドで通信が切れても、PC側の結果を後から受け取れるようにしました。",
+  "version": "0.0.92",
+  "notes": "iPhone版で右スワイプするとチャット一覧が開くようにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
