@@ -1,5 +1,5 @@
 {
-  "version": "0.0.98",
-  "notes": "中断された作業があるチャットを開いた時に、再開するかポップアップで聞くようにしました。",
+  "version": "0.0.99",
+  "notes": "説明文に混ざる中国語・韓国語の語を日本語に置き換えるようにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
