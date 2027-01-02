@@ -1,5 +1,5 @@
 {
-  "version": "0.0.88",
-  "notes": "AIが動いている時のアイコンが滑らかに回るようにしました。",
+  "version": "0.0.89",
+  "notes": "回るアイコンの繋ぎ目の違和感をなくしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
