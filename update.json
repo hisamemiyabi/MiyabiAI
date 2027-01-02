@@ -1,5 +1,5 @@
 {
-  "version": "0.0.102",
-  "notes": "同じ文を繰り返すループを防ぐため、繰り返し抑制を追加しました。",
+  "version": "0.0.103",
+  "notes": "通信が切れても生成を最後まで続けて結果を保存するようにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
