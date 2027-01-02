@@ -1,5 +1,5 @@
 {
-  "version": "0.0.131",
-  "notes": "使用者ごとにngrokのURLを分けられるようにしました。",
+  "version": "0.0.132",
+  "notes": "GoogleアカウントでPCとiPhoneを共有できるようにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
