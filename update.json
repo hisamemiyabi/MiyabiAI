@@ -1,5 +1,5 @@
 {
-  "version": "0.0.122",
-  "notes": "Gmailログインを組み込みました。",
+  "version": "0.0.123",
+  "notes": "アプリ内にGoogleログインボタンを追加しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
