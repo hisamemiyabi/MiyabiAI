@@ -1,5 +1,5 @@
 {
-  "version": "0.0.83",
-  "notes": "Claude分担を実装しました（大きな作業をGitHubへ書き出し、Claudeが実装と最終確認）。",
+  "version": "0.0.84",
+  "notes": "Claudeの報告後に成果の反映（プレビュー・保存・Issueを閉じる）まで行うようにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
