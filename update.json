@@ -1,5 +1,5 @@
 {
-  "version": "0.0.104",
-  "notes": "iPhone版の成果物ダウンロードを、準備→保存の2段階にして戻れなくならないようにしました。",
+  "version": "0.0.105",
+  "notes": "停止ボタンを押した時に確認ポップアップを出すようにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
