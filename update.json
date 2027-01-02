@@ -1,5 +1,5 @@
 {
-  "version": "0.0.107",
-  "notes": "全てのポップアップのデザインを揃えました。",
+  "version": "0.0.108",
+  "notes": "iPhone版で古い画面がキャッシュされないようにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
