@@ -1,5 +1,5 @@
 {
-  "version": "0.0.115",
+  "version": "0.0.116",
   "notes": "接続が切れても再接続して処理をリアルタイムに取得できるようにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
