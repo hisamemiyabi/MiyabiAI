@@ -1,5 +1,5 @@
 {
-  "version": "0.0.87",
-  "notes": "同じ操作を繰り返したときに止まらず、やり方を変えて続けるようにしました。",
+  "version": "0.0.88",
+  "notes": "AIが動いている時のアイコンが滑らかに回るようにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
