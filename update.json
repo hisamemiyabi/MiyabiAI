@@ -1,5 +1,5 @@
 {
-  "version": "0.0.108",
-  "notes": "iPhone版で古い画面がキャッシュされないようにしました。",
+  "version": "0.0.109",
+  "notes": "順番待ちポップアップを他のポップアップと同じデザインにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
