@@ -1,5 +1,5 @@
 {
-  "version": "0.0.81",
-  "notes": "Claudeと分担するオプションボタンを追加しました（大きな処理と最終確認をClaude Codeへ）。",
+  "version": "0.0.82",
+  "notes": "Claudeと分担がオンのときは、指示のたびにClaudeを起動するようにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
