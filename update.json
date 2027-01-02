@@ -1,5 +1,5 @@
 {
-  "version": "0.0.112",
-  "notes": "順番待ちでもチャットをすぐ送り、待ち番号をリアルタイム表示するようにしました。",
+  "version": "0.0.113",
+  "notes": "チャットを削除した際にチャット一覧からも消えるようにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
