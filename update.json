@@ -1,5 +1,5 @@
 {
-  "version": "0.0.130",
+  "version": "0.0.131",
   "notes": "使用者ごとにngrokのURLを分けられるようにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
