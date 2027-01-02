@@ -1,5 +1,5 @@
 {
-  "version": "0.0.95",
-  "notes": "テーマ選択・作業再開・再起動ボタンのデザインを他のボタンと揃えました。",
+  "version": "0.0.96",
+  "notes": "チャットを遡っている時に「最新に戻る」ボタンを出すようにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
