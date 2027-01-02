@@ -1,5 +1,5 @@
 {
-  "version": "0.0.85",
-  "notes": "Claude分担の判定を、MiyabiAIでかかる時間の見積もり（5分以上でClaude）に変えました。",
+  "version": "0.0.86",
+  "notes": "iPhone版をキャリア回線でも使えるよう、Tailscale用の外出先URLとQRコードを設定画面に出すようにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
