@@ -1,5 +1,5 @@
 {
-  "version": "0.0.103",
-  "notes": "通信が切れても生成を最後まで続けて結果を保存するようにしました。",
+  "version": "0.0.104",
+  "notes": "iPhone版の成果物ダウンロードを、準備→保存の2段階にして戻れなくならないようにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
