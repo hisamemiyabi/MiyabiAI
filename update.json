@@ -1,5 +1,5 @@
 {
-  "version": "0.0.109",
-  "notes": "順番待ちポップアップを他のポップアップと同じデザインにしました。",
+  "version": "0.0.110",
+  "notes": "新しいチャットを押した時点でチャット一覧に追加されるようにしました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
