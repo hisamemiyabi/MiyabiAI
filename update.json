@@ -1,5 +1,5 @@
 {
-  "version": "0.0.94",
-  "notes": "説明文に他言語が混ざらないよう、日本語のみの指示を強めました。",
+  "version": "0.0.95",
+  "notes": "テーマ選択・作業再開・再起動ボタンのデザインを他のボタンと揃えました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
