@@ -1,5 +1,5 @@
 {
-  "version": "0.0.76",
-  "notes": "素材・開発モードとGitHubコネクト、APK/IPA添付の修正を合わせました。",
+  "version": "0.0.77",
+  "notes": "Claudeなど他のAIもアップデート管理できるようCLAUDE.mdを追加しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
