@@ -1,5 +1,5 @@
 {
-  "version": "0.0.113",
-  "notes": "チャットを削除した際にチャット一覧からも消えるようにしました。",
+  "version": "0.0.114",
+  "notes": "設定画面を整理し、VPNインストールボタンを追加しました。",
   "download_url": "https://api.github.com/repos/hisamemiyabi/MiyabiAI/contents/miyabi-ai-pc.zip"
 }
